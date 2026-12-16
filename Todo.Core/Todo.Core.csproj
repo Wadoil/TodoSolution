@@ -7,7 +7,7 @@
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
     <PackageId>Todo.Core</PackageId>
     <Version>0.1.0</Version>
-    <Authors>Mr-Eugene2007</Authors>
+    <Authors>Wadoil</Authors>
     <Company>NATK</Company>
     <Description>Simple Todo core library with JSON persistence</Description>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
